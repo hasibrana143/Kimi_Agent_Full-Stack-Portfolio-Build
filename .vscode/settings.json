@@ -1,0 +1,57 @@
+{
+  "css.validate": false,
+  "stylelint.enable": true,
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "tailwindCSS.includeLanguages": {
+    "typescript": "javascript",
+    "typescriptreact": "javascript"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["cn\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"]
+  ],
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "stylelint.config": {
+    "rules": {
+      "at-rule-no-unknown": [
+        true,
+        {
+          "ignoreAtRules": [
+            "tailwind",
+            "apply",
+            "layer",
+            "variants",
+            "responsive",
+            "screen",
+            "extend",
+            "theme"
+          ]
+        }
+      ]
+    }
+  },
+  "cSpell.words": [
+    "alexchen",
+    "cmdk",
+    "ecommerce",
+    "gtag",
+    "Hasib",
+    "kimi",
+    "longtask",
+    "periodicsync",
+    "Rana",
+    "realestate",
+    "taskapp",
+    "themechange",
+    "ttfb",
+    "vaul"
+  ]
+}
